@@ -1,0 +1,53 @@
+/*Identifica o html e o relaciona com o css*/
+#container{
+    border: solid 5px black;
+    width: 900px;
+    padding: 10px;
+    margin:0 auto;
+}
+/*Seletores de Tag*/
+header{
+    background-color: blue;
+    height: 50px;
+}
+nav{
+    background-color: aqua;
+    height: 100px;
+}
+main{
+    border:dotted 2px black;
+    padding: 5px;
+}
+section{
+    background-color: green;
+    padding: 10px;
+}
+article{
+    border: solid 2px black;
+    padding: 10px;
+}
+/*Seletores de Classe*/
+.caixa{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: white;
+    display: flex;
+    gap: 5px;
+}
+.titulo{
+    color: brown;
+    font-style: italic;
+}
+/* Seletores Encadeados */
+aside img{
+    width: 100px;
+}
+.caixa p{
+    border: solid 1px black;
+}
+/*Seletores Agrupados*/
+footer, aside{
+    border: double 2px darkgreen;
+    height: 200px;
+    background-color: cornflowerblue;
+}
